@@ -1,7 +1,7 @@
-life-playground
+playground
 ===
 
-My playground for learning about cellular automata, emergence, simulating sentience and so on.
+A playground for learning.
 
 # Running
 
@@ -12,6 +12,10 @@ My playground for learning about cellular automata, emergence, simulating sentie
 ```shell
 go run cmd/life/main.go
 ```
+
+### Controls
+
+Scroll for zooming. E for increasing speed, Q for decreasing speed. Hold shift while pressing any of these to increase/decrease by a factor of 5.
 
 # License
 
